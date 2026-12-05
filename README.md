@@ -23,3 +23,5 @@ CGO_ENABLED=0 GOOS=linux GOARCH=arm64 make -e buildx
 ```
 
 The binaries are written to the `build` directory.
+
+test new signature
